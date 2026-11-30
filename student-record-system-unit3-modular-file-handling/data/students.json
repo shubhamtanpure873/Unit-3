@@ -1,0 +1,34 @@
+{
+  "101": {
+    "roll": "101",
+    "name": "Aarav Patil",
+    "department": "CSE",
+    "semester": 3,
+    "marks": {
+      "Mathematics": 88.0,
+      "Science": 92.0,
+      "English": 95.0,
+      "Computer Science": 90.0
+    },
+    "attendance": {
+      "attended": 46,
+      "total": 50
+    }
+  },
+  "102": {
+    "roll": "102",
+    "name": "Diya Joshi",
+    "department": "CSE",
+    "semester": 3,
+    "marks": {
+      "Mathematics": 45.0,
+      "Science": 68.0,
+      "English": 38.0,
+      "Computer Science": 60.0
+    },
+    "attendance": {
+      "attended": 35,
+      "total": 50
+    }
+  }
+}
