@@ -4,7 +4,7 @@
 
 The system is split into reusable modules, stores records **permanently** in a JSON file, generates report cards and CSV exports, and **keeps running** when users enter invalid data or files are missing/corrupt.
 
-- **Author:** Khushi Pansare (Roll No. 48)
+- **Author:** Shubham Tanpure (Roll No. 47)
 - **Language:** Python 3.8+ (standard library only)
 
 ## Features
